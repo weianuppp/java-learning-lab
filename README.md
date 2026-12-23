@@ -18,6 +18,8 @@ Java 面向对象程序设计实验代码，按实验报告编号整理。
 | 12 | 学生管理系统 | `12-student-management-system/StudentManagementSystemDemo.java` |
 | 13 | 加法计算器 | `13-addition-calculator/AdditionCalculatorDemo.java` |
 | 14 | 记事本 | `14-notepad/NotepadDemo.java` |
+| 15 | 网络售票系统 | `15-ticket-system/TicketSalesSystem.java` |
+| 16 | 抢红包 | `16-red-package/RedPacketGame.java` |
 
 每个目录只包含该次实验的一组相关 Java 源码。
 
